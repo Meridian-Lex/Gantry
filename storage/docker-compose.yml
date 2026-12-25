@@ -39,7 +39,7 @@ services:
       start_period: 40s
 
   qdrant:
-    image: qdrant/qdrant:v1.17.0
+    image: qdrant/qdrant:v1.20.4
     container_name: stratavore-qdrant
     restart: unless-stopped
     ports:
@@ -103,7 +103,7 @@ services:
       start_period: 40s
 
   rabbitmq:
-    image: rabbitmq:4.2-management
+    image: rabbitmq:4.4-management
     container_name: stratavore-rabbitmq
     restart: unless-stopped
     env_file:
