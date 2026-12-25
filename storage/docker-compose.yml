@@ -16,7 +16,7 @@ volumes:
 
 services:
   postgres:
-    image: pgvector/pgvector:0.8.2-pg16
+    image: pgvector/pgvector:1.0.0-pg16
     container_name: stratavore-postgres
     restart: unless-stopped
     env_file:
